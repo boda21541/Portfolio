@@ -242,6 +242,44 @@ section{
   font-weight:700;
 }
 
+.project img{
+  width:100%;
+  aspect-ratio:3/2;
+  object-fit:cover;
+  object-position:top left;
+  border-radius:10px;
+  margin-bottom:16px;
+}
+
+.project .tag{
+  color:#93c5fd;
+  font-size:0.9rem;
+  margin-bottom:10px;
+}
+
+.project ul{
+  padding-left:18px;
+  margin-bottom:18px;
+  color:#dbeafe;
+  line-height:1.7;
+}
+
+.project .links a{
+  margin-right:18px;
+}
+
+.project.featured{
+  grid-column:1/-1;
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  gap:26px;
+  align-items:center;
+}
+
+.project.featured img{
+  margin-bottom:0;
+}
+
 /* CONTACT */
 .contact p{
   margin-bottom:12px;
@@ -262,6 +300,10 @@ footer{
 
 /* MOBILE */
 @media(max-width:768px){
+
+.project.featured{
+  grid-template-columns:minmax(0,1fr);
+}
 
 .hero h1{
   font-size:2.4rem;
@@ -329,7 +371,7 @@ Driving operational excellence through data, automation, and continuous improvem
 <h2 class="section-title">About Me</h2>
 
 <div class="card about-text">
-Results-driven engineer with experience in manufacturing operations, quality systems, validation, and analytics. Proven ability to improve processes, build dashboards, reduce waste, and support cross-functional business goals. Interested in Industrial Engineering, Supply Chain, Operations Excellence, and Data Analytics roles.
+Results-driven engineer with experience in manufacturing operations, quality systems, validation, and analytics. Proven ability to improve processes, build dashboards, reduce waste, and support cross-functional business goals. Interested in Industrial Engineering, Supply Chain, Operations Excellence, and Data Analytics roles. Recent work includes monitoring dashboards and reporting systems for field teams.
 </div>
 </section>
 
@@ -348,6 +390,8 @@ Results-driven engineer with experience in manufacturing operations, quality sys
 <div class="skill">IQ / OQ / PQ</div>
 <div class="skill">Root Cause Analysis</div>
 <div class="skill">Process Improvement</div>
+<div class="skill">Dashboard Development</div>
+<div class="skill">Field Operations Reporting</div>
 </div>
 </section>
 
@@ -383,35 +427,78 @@ Results-driven engineer with experience in manufacturing operations, quality sys
 
 <div class="projects">
 
-<div class="project">
+<article class="project featured">
+<img src="images/field-team-dashboard.png" alt="Field Team Dashboard showing site coverage, weekly visits and overdue visits, with sample data" loading="lazy">
+<div>
+<h3>Field Team Dashboard</h3>
+<p class="tag">Personal project | JavaScript, HTML, CSS</p>
+<p>A dashboard and reporting system for any team that works in the field. Labels can be renamed to suit clinics, stores, schools or project sites.</p>
+<ul>
+<li>Site coverage, overdue visits and low stock on one screen</li>
+<li>Morning plan and evening update from each team member, with photo</li>
+<li>Rankings and a monthly report that prints or saves as PDF</li>
+<li>CSV import and export, backup and restore, dark mode and mobile layout</li>
+</ul>
+<p class="links"><a href="https://boda21541.github.io/field-team-dashboard/" target="_blank" rel="noopener">Live demo →</a> <a href="https://github.com/boda21541/field-team-dashboard" target="_blank" rel="noopener">Code →</a></p>
+</div>
+</article>
+
+<article class="project featured">
+<img src="images/atl-monitoring.png" alt="District map of Andhra Pradesh from the monitoring dashboard" loading="lazy">
+<div>
+<h3>ATL Schools Monitoring Dashboard</h3>
+<p class="tag">Programme dashboard | Next.js, TypeScript, Tailwind CSS</p>
+<p>Web dashboard used to monitor Atal Tinkering Labs in 545 government schools across 26 districts of Andhra Pradesh.</p>
+<ul>
+<li>District map and school coverage</li>
+<li>Visit tracking for 13 technical coordinators, with due and overdue counts</li>
+<li>Lab inventory, rankings, resource persons and shared resources</li>
+</ul>
+<p class="links"><a href="https://github.com/boda21541/atl-monitor" target="_blank" rel="noopener">Project overview →</a></p>
+</div>
+</article>
+
+<article class="project">
+<img src="images/supply-chain.png" alt="Supply chain control tower dashboard" loading="lazy">
+<div>
 <h3>Supply Chain Control Tower</h3>
-<p>
-SQL + Power BI dashboard to monitor inventory health, supplier lead times, delayed orders, and planning risk.
-</p>
-<a href="https://github.com/boda21541/Supply-Chain-Control-Tower" target="_blank">
-View Project →
-</a>
+<p class="tag">SQL, Power BI</p>
+<p>Simulated control tower for a medical device manufacturer, monitoring inventory health, supplier lead times, delayed orders and planning risk.</p>
+<p class="links"><a href="https://github.com/boda21541/Supply-Chain-Control-Tower" target="_blank" rel="noopener">View project →</a></p>
 </div>
+</article>
 
-<div class="project">
-<h3>Manufacturing OEE Dashboard</h3>
-<p>
-Production analytics dashboard measuring availability, performance, quality, downtime, and shift efficiency.
-</p>
-<a href="https://github.com/boda21541" target="_blank">
-Coming Soon →
-</a>
+<article class="project">
+<div>
+<h3>Solar River Cleaning Robot</h3>
+<p class="tag">CleanTech robotics | Design and documentation</p>
+<p>Design for an autonomous, solar-powered, twin-hull robot that cleans rivers, documented with project reports, bills of materials and CAD guides.</p>
 </div>
+</article>
 
-<div class="project">
-<h3>Quality Analytics Automation</h3>
-<p>
-Automated complaint and CAPA reporting workflows using Excel / BI tools to reduce manual effort.
-</p>
-<a href="https://github.com/boda21541" target="_blank">
-Coming Soon →
-</a>
+<article class="project">
+<div>
+<h3>AI Complaint Analytics Chatbot</h3>
+<p class="tag">Power BI, Excel, compliance reporting</p>
+<p>AI chatbot for global complaint analytics and audit-ready reporting.</p>
 </div>
+</article>
+
+<article class="project">
+<div>
+<h3>Manufacturing Quality and Production Analytics</h3>
+<p class="tag">Power BI, Excel, generative AI</p>
+<p>Automated dashboards for production output, defect trends, downtime and yield in an FDA 21 CFR 820 and ISO-aligned environment.</p>
+</div>
+</article>
+
+<article class="project">
+<div>
+<h3>Compliance Reporting Automation</h3>
+<p class="tag">Power BI, Excel, Copilot</p>
+<p>Moved manual Excel compliance reports into central Power BI and SharePoint dashboards.</p>
+</div>
+</article>
 
 </div>
 </section>

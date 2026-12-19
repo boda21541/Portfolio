@@ -1,1 +1,9 @@
-# Jaswanth Boda Portfolio.
+# Jaswanth Boda Portfolio
+
+Personal portfolio: experience, skills and projects. Open `index.html` to view it.
+
+## Featured projects
+
+- [Field Team Dashboard](https://github.com/boda21541/field-team-dashboard): dashboard and reporting system for any field team
+- [ATL Schools Monitoring Dashboard](https://github.com/boda21541/atl-monitor): monitoring 545 school labs across 26 districts
+- [Supply Chain Control Tower](https://github.com/boda21541/Supply-Chain-Control-Tower): SQL and Power BI inventory and supplier risk
